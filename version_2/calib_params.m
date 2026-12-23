@@ -12,16 +12,16 @@ T_hs = T_s/2;
 %del_t = D1*T_hs;
 
 %phase shift delay in degree
-shift_deg = 25;
+shift_deg = -25;
 del_t = shift_deg/(360*f_sw);
 
-L_ls = 42.61e-6;
+L_ls = 42.6e-6;
 L_ls_ESR = 0.01;
 
 Cout = 27e-6;
 Cout_ESR = 0.01;
 
-C_dc = 37.1;
+C_dc = 37.17;
 C_dc_ESR = 0.02;
 
 R_load = 4.5;
